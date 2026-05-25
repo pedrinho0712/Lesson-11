@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 40px;
+}
+
+/* Main container */
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Navigation buttons */
+.nav-buttons button {
+    margin-right: 10px;
+    padding: 10px;
+    cursor: pointer;
+
+    /* Smooth color transition */
+    transition: background-color 0.4s;
+}
+
+.nav-buttons button:hover {
+    background-color: lightblue;
+}
+
+/* Page sections */
+.page-section {
+
+    margin-top: 20px;
+
+    /* Fade animation */
+    animation: fadeIn 0.5s;
+
+}
+
+/* Hidden sections */
+.hidden {
+    display: none;
+}
+
+/* Student list */
+ul {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Back to top button */
+#top-button {
+
+    position: fixed;
+
+    bottom: 20px;
+
+    right: 20px;
+
+    padding: 10px;
+
+    cursor: pointer;
+
+    background-color: darkblue;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    transition: opacity 0.5s;
+
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}

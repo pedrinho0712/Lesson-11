@@ -1,0 +1,88 @@
+{% extends "grades/layout.html" %}
+
+{% block body %}
+
+<!-- Navigation buttons -->
+<div class="nav-buttons">
+
+    <button data-page="home">
+        Home
+    </button>
+
+    <button data-page="about">
+        About
+    </button>
+
+    <button data-page="api">
+        API Data
+    </button>
+
+</div>
+
+<hr>
+
+<!-- HOME SECTION -->
+<section id="home" class="page-section">
+
+    <h2>Student Dashboard</h2>
+
+    <p id="counter">
+        Loading...
+    </p>
+
+    <button id="toggle-button">
+        Show / Hide Students
+    </button>
+
+    <button id="refresh-button">
+        Refresh Students
+    </button>
+
+    <ul id="student-list">
+
+    </ul>
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="page-section hidden">
+
+    <h2>About This Project</h2>
+
+    <p>
+        This project uses Django and JavaScript
+        to create a single-page application.
+    </p>
+
+    <p>
+        The webpage dynamically loads student
+        data using fetch() and a custom API.
+    </p>
+
+</section>
+
+<!-- API SECTION -->
+<section id="api" class="page-section hidden">
+
+    <h2>API Information</h2>
+
+    <p>
+        API Endpoint:
+    </p>
+
+    <p>
+        /api/students/
+    </p>
+
+    <p>
+        The API returns JSON data from the Django backend.
+    </p>
+
+</section>
+
+<!-- Back to top button -->
+<button id="top-button" class="hidden">
+    Back To Top
+</button>
+
+{% endblock %}

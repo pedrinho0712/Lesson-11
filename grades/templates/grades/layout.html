@@ -1,0 +1,40 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Student Dashboard</title>
+
+    <!-- Load CSS -->
+    <link rel="stylesheet" href="{% static 'grades/styles.css' %}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Grade Dashboard</h1>
+
+        <nav>
+            <a href="{% url 'grades:index' %}">Home</a>
+            |
+            <a href="{% url 'grades:add' %}">Add Student</a>
+        </nav>
+
+        <hr>
+
+        {% block body %}
+        {% endblock %}
+
+    </div>
+
+    <!-- Load JavaScript -->
+    <script src="{% static 'grades/script.js' %}"></script>
+
+</body>
+</html>
